@@ -1,0 +1,21 @@
+[package]
+name = "sistema-cobranca-biblioteca-ifc"
+version = "0.1.0"
+edition = "2021"
+description = "Desktop application for processing library fines and overdue items"
+
+[dependencies]
+anyhow = "1"
+calamine = { version = "0.31", features = ["chrono"] }
+chrono = { version = "0.4", features = ["serde"] }
+eframe = "0.31"
+lettre = { version = "0.11", default-features = false, features = ["builder", "pool", "smtp-transport", "rustls-tls"] }
+pulldown-cmark = "0.12"
+regex = "1"
+rfd = { version = "0.15", default-features = false, features = ["async-std", "xdg-portal"] }
+rust_xlsxwriter = "0.90"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"

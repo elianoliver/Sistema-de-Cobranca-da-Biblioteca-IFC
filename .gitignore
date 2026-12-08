@@ -1,5 +1,10 @@
-# ============ IGNORE FILES LOCAIS ================
+# Rust builds and local application data
+target/
+config.json
+.config.json.tmp
+unificado.xlsx
 
+# ============ IGNORE FILES LOCAIS ================
 teste2.py
 *.xlsx
 *.json
